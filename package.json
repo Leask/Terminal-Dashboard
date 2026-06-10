@@ -14,7 +14,7 @@
     "@xterm/addon-serialize": "^0.13.0",
     "@xterm/headless": "^5.5.0",
     "@xterm/xterm": "^5.5.0",
-    "koa": "^2.15.5",
+    "koa": "^3.1.2",
     "koa-mount": "^4.0.0",
     "koa-static": "^5.0.0",
     "node-pty": "^1.1.0",
