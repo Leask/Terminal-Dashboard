@@ -6,6 +6,7 @@
   "type": "module",
   "main": "src/server.js",
   "scripts": {
+    "postinstall": "node scripts/prepare-node-pty.mjs",
     "start": "NODE_ENV=production node src/server.js",
     "dev": "NODE_ENV=development node src/server.js",
     "test": "node --test"
@@ -18,7 +19,7 @@
     "koa-mount": "^4.0.0",
     "koa-static": "^5.0.0",
     "node-pty": "^1.1.0",
-    "ws": "^8.18.0"
+    "ws": "^8.22.2"
   },
   "allowScripts": {
     "node-pty@1.1.0": true
