@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.leask.terminal-dashboard</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/leask/Library/Application Support/Terminal-Dashboard/start-macos.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/leask</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+    <key>LimitLoadToSessionType</key>
+    <string>Aqua</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/Users/leask</string>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>NODE_ENV</key>
+        <string>production</string>
+        <key>HOST</key>
+        <string>127.0.0.1</string>
+        <key>PORT</key>
+        <string>8098</string>
+        <key>DASHBOARD_SCRIPT</key>
+        <string>/Users/leask/dotfiles/dashboard</string>
+        <key>DASHBOARD_PROJECT_DIR</key>
+        <string>/Volumes/Betty/dashboard</string>
+        <key>DASHBOARD_START_DELAY_SECONDS</key>
+        <string>120</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/Users/leask/Library/Logs/Terminal-Dashboard/stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/leask/Library/Logs/Terminal-Dashboard/stderr.log</string>
+</dict>
+</plist>
